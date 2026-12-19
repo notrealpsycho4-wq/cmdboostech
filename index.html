@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CMDBoostech — All-in-One Windows Optimizer (Discord Safe)</title>
+<meta name="description" content="Portable single-file Windows 10/11 PC optimizer .bat that trims bloat, clears temp junk, flushes DNS, and unlocks Ultimate Performance while keeping Discord safe.">
+<meta name="theme-color" content="#070a10">
+<style>
+:root{--bg:#070a10;--panel:#0c121d;--line:#193245;--green:#00ff88;--cyan:#00f0ff;--pink:#ff2e93;--text:#ecf8ff;--muted:#88a4b8}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(circle at top,#0d1b2a 0%,var(--bg) 55%);color:var(--text);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:760px;margin:0 auto;padding:32px 20px 56px}
+.tag{display:inline-block;border:1px solid var(--cyan);color:var(--cyan);border-radius:999px;padding:4px 14px;font:700 13px Consolas,monospace}
+h1{font-size:clamp(32px,7vw,52px);line-height:1.08;margin:16px 0 12px;font-weight:900}
+h1 span{color:var(--green);text-shadow:0 0 18px rgba(0,255,136,.45)}
+.lead{color:var(--muted);font-size:18px;margin:0 0 24px}
+.btn{display:block;text-align:center;background:linear-gradient(90deg,var(--green),var(--cyan));color:#04100b;text-decoration:none;font-weight:900;font-size:19px;border-radius:14px;padding:16px 20px;box-shadow:0 0 24px rgba(0,255,136,.28)}
+.btn small{display:block;font-weight:600;font-size:13px;opacity:.8}
+.btn:hover{filter:brightness(1.08)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:18px 0}
+.chips li{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:6px 12px;font-size:14px;color:var(--cyan)}
+.note{background:var(--panel);border-left:4px solid var(--pink);border-radius:10px;padding:12px 16px;margin:16px 0;font-size:15px;color:var(--text)}
+section{margin-top:34px;padding-top:26px;border-top:1px solid var(--line)}
+h2{margin:0 0 14px;font-size:23px;color:var(--cyan)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:15px}
+.card h3{margin:0 0 6px;font-size:16px;color:var(--green);font-family:Consolas,monospace}
+.card p{margin:0;font-size:14px;color:var(--muted)}
+.copy{display:flex;gap:10px;align-items:center;background:#04070c;border:1px solid var(--line);border-radius:10px;padding:12px;margin-top:10px}
+.copy code{flex:1;font:13.5px/1.45 Consolas,monospace;color:var(--green);overflow-wrap:anywhere}
+button{cursor:pointer;background:var(--panel);color:var(--cyan);border:1px solid var(--cyan);border-radius:8px;padding:7px 12px;font:700 13px Consolas,monospace}
+footer{margin-top:36px;padding-top:18px;border-top:1px solid var(--line);color:var(--muted);font-size:13px}
+</style>
+</head>
+<body>
+<main>
+  <span class="tag">&gt;_ CMDBOOSTECH (@CMDBoostech) // PORTABLE TOOL</span>
+  <h1>All-in-One <span>Windows Optimizer</span></h1>
+  <p class="lead">One portable <code>.bat</code> file for Windows 10 &amp; 11. Trims background bloat, stops optional telemetry/indexing services, cleans gigabytes of temp junk, flushes DNS, and unlocks Ultimate Performance—while keeping <strong>Discord &amp; Windows safe</strong>.</p>
+
+  <a class="btn" href="./CMDBoost_AllInOne_Optimizer.bat" download="CMDBoost_AllInOne_Optimizer.bat">
+    Download CMDBoost_AllInOne_Optimizer.bat
+    <small>Single portable file (~7 KB) • Zero install • Open-source batch + PowerShell</small>
+  </a>
+
+  <ul class="chips">
+    <li>Windows 10 / 11</li>
+    <li>Discord Protected</li>
+    <li>Reversible Services (Reboot)</li>
+    <li>Includes Dry-Run Preview</li>
+  </ul>
+
+  <div class="note">
+    <strong>Windows SmartScreen note:</strong> Because batch scripts downloaded from the web are unsigned, Windows may show <em>"Windows protected your PC"</em>. Right-click the file → <strong>Properties</strong> → check <strong>Unblock</strong> (or click <strong>More info → Run anyway</strong>), and inspect the script in Notepad anytime before running.
+  </div>
+
+  <section>
+    <h2>5 Built-in Modes</h2>
+    <div class="grid">
+      <div class="card"><h3>[1] All-in-One Boost</h3><p>Stops bloat apps + browsers, stops optional services, cleans temp &amp; shader caches, flushes DNS, and sets Ultimate Performance.</p></div>
+      <div class="card"><h3>[2] Boost (Keep Browsers)</h3><p>Runs the full cleanup, DNS flush, and power plan boost while keeping Chrome, Edge, Firefox, Brave, and Opera open.</p></div>
+      <div class="card"><h3>[3] Gaming / Discord Trim</h3><p>Quickly trims background apps and optional services + flushes DNS while protecting Discord and active browsers.</p></div>
+      <div class="card"><h3>[4] Deep Repair</h3><p>Creates a System Restore Point, resets Winsock &amp; IP stack, and runs <code>sfc /scannow</code> + <code>DISM RestoreHealth</code>.</p></div>
+      <div class="card"><h3>[5] Dry-Run Preview</h3><p>Safely scans and lists every process, service, and temp folder that would be affected—without changing anything.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Verify File Integrity (SHA-256)</h2>
+    <p>Run this in PowerShell to verify your downloaded copy matches the exact build:</p>
+    <div class="copy">
+      <code>Get-FileHash "$env:USERPROFILE\Downloads\CMDBoost_AllInOne_Optimizer.bat" -Algorithm SHA256</code>
+      <button data-copy>Copy</button>
+    </div>
+    <div class="copy">
+      <code>7F5F8074251FBA438207D4BE546B43C402F678C06A9EFEA2CE6BB7569DA46D0B</code>
+      <button data-copy>Copy</button>
+    </div>
+  </section>
+
+  <footer>
+    CMDBoostech (@CMDBoostech) • Uses native Windows utilities only. Always inspect scripts before running with Administrator privileges.
+  </footer>
+</main>
+<script>
+document.querySelectorAll("[data-copy]").forEach(function(btn){
+  btn.addEventListener("click",function(){
+    var txt=btn.parentNode.querySelector("code").textContent;
+    navigator.clipboard.writeText(txt).then(function(){
+      var old=btn.textContent; btn.textContent="Copied!";
+      setTimeout(function(){btn.textContent=old;},1400);
+    });
+  });
+});
+</script>
+</body>
+</html>
